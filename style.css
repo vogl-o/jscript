@@ -5,12 +5,16 @@ font-size: 20px;}
 
 h1{text-align: center;}
 
-p{width: 450px;
-text-align: justify;
-line-height: 1.5;
-margin:50px ;}
+#datum, #odpocet{text-align: center;
+font-weight: bold;}
 
-img{margin: 0 100px;}
+#levy{float: left;
+width: 450px;
+margin: 0 50px;}
 
-.vpravo{float: right;}
-.vlevo{float: left;}
+#pravy{float: right;
+width: 450px;
+margin: 0 50px;}
+
+p{text-align: justify;
+line-height: 1.5;}
