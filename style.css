@@ -15,7 +15,8 @@ img {width: 100%;}}
 
 #pravy{float: right;
 width: 450px;
-margin: 0 50px;}
+margin: 0 50px;
+img {width: 100%;}}
 
 p{text-align: justify;
 line-height: 1.5;}
