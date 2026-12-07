@@ -1,0 +1,16 @@
+body{background-color: blanchedalmond;
+color: rgb(68, 9, 9);
+font-family: Arial, Helvetica, sans-serif;
+font-size: 20px;}
+
+h1{text-align: center;}
+
+p{width: 450px;
+text-align: justify;
+line-height: 1.5;
+margin:50px ;}
+
+img{margin: 0 100px;}
+
+.vpravo{float: right;}
+.vlevo{float: left;}
